@@ -2,7 +2,7 @@
 General-purpose non-UI JavaScript support code, for both client and server-side use.
 
 Published as an npm package on [GitHub Packages](https://github.com/gpellicciotta/support.js/packages/),
-licensed under the [MIT License](LICENSE.md).
+licensed under the [MIT License](LICENSE.md); see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 Visual design tokens, stylesheets, UI components, and the application shell live in
 [`support.webapp`](https://github.com/gpellicciotta/support.webapp).

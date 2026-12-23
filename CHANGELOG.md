@@ -8,6 +8,7 @@ All notable changes to this project are documented here.
 ---
 
 ## v4.0.1-pre
+- Docs: Normalized [LICENSE.md](LICENSE.md) to the shared MIT text and added [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## v4.0.0 [released: 2026-11-23]
 - FrontEnd: **[breaking]** Removed `css/` stylesheets and CSS package exports; migrate visual styling to `support.webapp`.
